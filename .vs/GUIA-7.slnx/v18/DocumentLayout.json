@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\guia-7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|solutionrelative:guia-7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\guia-7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|solutionrelative:guia-7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|c:\\users\\alvaro rivas\\desktop\\practica 5\\guia-7\\guia-7\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|solutionrelative:guia-7\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\guia-7\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|solutionrelative:guia-7\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\guia-7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C31D4A65-5DB0-4883-8B98-EE440898693E}|GUIA-7\\GUIA-7.csproj|solutionrelative:guia-7\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CONEXION.cs",
+              "DocumentMoniker": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\CONEXION.cs",
+              "RelativeDocumentMoniker": "GUIA-7\\CONEXION.cs",
+              "ToolTip": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\CONEXION.cs",
+              "RelativeToolTip": "GUIA-7\\CONEXION.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:05:51.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Form2.cs",
+              "RelativeDocumentMoniker": "GUIA-7\\Form2.cs",
+              "ToolTip": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Form2.cs",
+              "RelativeToolTip": "GUIA-7\\Form2.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:04:53.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Form1.cs",
+              "RelativeDocumentMoniker": "GUIA-7\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Form1.cs",
+              "RelativeToolTip": "GUIA-7\\Form1.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAACQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:04:02.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Form1.cs",
+              "RelativeDocumentMoniker": "GUIA-7\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "GUIA-7\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:03:44.652Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Program.cs",
+              "RelativeDocumentMoniker": "GUIA-7\\Program.cs",
+              "ToolTip": "C:\\Users\\Alvaro Rivas\\Desktop\\PRACTICA 5\\GUIA-7\\GUIA-7\\Program.cs",
+              "RelativeToolTip": "GUIA-7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T04:01:27.018Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
